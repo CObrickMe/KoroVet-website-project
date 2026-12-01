@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\js\\validation.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:js\\validation.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\js\\calculator.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:js\\calculator.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\appointment.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:appointment.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,21 +18,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "validation.js",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\js\\validation.js",
-              "RelativeDocumentMoniker": "js\\validation.js",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\js\\validation.js",
-              "RelativeToolTip": "js\\validation.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-11-17T21:16:46.181Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -47,20 +30,20 @@
               "RelativeToolTip": "index.html",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-11-17T21:16:39.827Z",
+              "WhenOpened": "2026-11-24T21:55:04.285Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appointment.html",
-              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\appointment.html",
-              "RelativeDocumentMoniker": "appointment.html",
-              "ToolTip": "D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\appointment.html",
-              "RelativeToolTip": "appointment.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-11-17T21:16:31.767Z",
+              "DocumentIndex": 0,
+              "Title": "calculator.js",
+              "DocumentMoniker": "D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\js\\calculator.js",
+              "RelativeDocumentMoniker": "js\\calculator.js",
+              "ToolTip": "D:\\\u041B\u0410\u0411\u0418 \u0423\u041D\u0406\u0412\u0415\u0420\\2\u043A\u0443\u0440\u04411\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0412\u0435\u0431\\lab 8 Koro-vet Git\\KoroVet-website-project\\js\\calculator.js",
+              "RelativeToolTip": "js\\calculator.js",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAowJgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-24T21:54:54.956Z",
               "EditorCaption": ""
             }
           ]

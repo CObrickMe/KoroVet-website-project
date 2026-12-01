@@ -4,16 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Послуги - КороВет</title>
-    
+    <meta name="description" content="Ветеринарні послуги клініки КороВет у Львові: терапія, вакцинація, УЗД, лабораторія, хірургія та цілодобовий стаціонар.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-    
-    <!-- Підключення Tailwind CSS через CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
     <script>
         tailwind.config = {
             theme: {
@@ -26,9 +22,9 @@
                         background: '#F9F8F6',
                         surface: '#FFFFFF',
                         'text-main': '#2C302E',
-                        'text-muted': '#848981',
+                        'text-muted': '#5F655D',
                         border: '#e0e0e0',
-                        error: '#E76F51',
+                        error: '#C44D30',
                     },
                     fontFamily: {
                         primary: ['Inter', 'system-ui', 'sans-serif'],
@@ -38,142 +34,195 @@
             }
         }
     </script>
-    <link rel="stylesheet" href="css/style.css">
 </head>
-<!-- Додано inner-bg, щоб повністю прибрати фонову картинку собаки/кота -->
-<body class="inner-bg flex flex-col min-h-screen justify-between bg-background text-text-main font-primary">
-    <a href="#main" class="skip-link">Перейти до основного контенту</a>
+<body class="bg-background text-text-main font-primary flex flex-col min-h-screen">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 focus:z-[100] focus:bg-primary focus:text-white focus:p-2">
+        Перейти до основного контенту
+    </a>
 
-    <div class="page-container w-full flex-grow flex flex-col">
-        <!-- Шапка (Header) -->
-        <header class="header">
-            <a href="index.html" class="logo flex items-center gap-3" aria-label="Головна сторінка КороВет">
-                <img src="Assets/icons/Лого.svg" alt="Логотип КороВет" class="logo-icon w-8 h-8 object-contain">
-                КороВет
+    <header class="bg-surface/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-primary text-xl font-bold font-heading rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <img src="Assets/icons/Лого.svg" alt="Логотип КороВет" width="28" height="28" class="w-7 h-7 object-contain">
+                <span>КороВет</span>
             </a>
 
-            <!-- Повна навігація з пунктом "Головна" -->
-            <nav class="navigation" aria-label="Головне меню">
-                <ul class="nav-list">
-                    <li><a href="index.html" class="nav-link">Головна</a></li>
-                    <li><a href="services.html" class="nav-link active">Послуги</a></li>
-                    <li><a href="team.html" class="nav-link">Команда</a></li>
-                    <li><a href="packages.html" class="nav-link">Пакети</a></li>
-                    <li><a href="blog.html" class="nav-link">Блог</a></li>
-                    <li><a href="contacts.html" class="nav-link">Контакти</a></li>
-                </ul>
+            <nav class="hidden lg:flex gap-5 font-medium text-sm" aria-label="Головне меню">
+                <a href="index.html" class="text-text-main hover:text-primary transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">Головна</a>
+                <a href="services.html" class="text-primary font-bold transition hover:text-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">Послуги</a>
+                <a href="team.html" class="text-text-main hover:text-primary transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">Команда</a>
+                <a href="packages.html" class="text-text-main hover:text-primary transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">Пакети</a>
+                <a href="blog.html" class="text-text-main hover:text-primary transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">Блог</a>
+                <a href="contacts.html" class="text-text-main hover:text-primary transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">Контакти</a>
             </nav>
 
-            <a href="index.html#urgent" class="btn-urgent">Термінова допомога &rarr;</a>
-        </header>
+            <div class="flex items-center gap-2 sm:gap-4">
+                <a href="contacts.html" class="bg-primary hover:bg-primary-hover text-white px-4 py-2 rounded-md font-semibold transition shadow-sm outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 flex items-center justify-center text-xs sm:text-sm">
+                    <span class="sm:hidden flex items-center gap-1"><i class="fa-solid fa-briefcase-medical" aria-hidden="true"></i> Екстрено</span>
+                    <span class="hidden sm:inline">Термінова допомога &rarr;</span>
+                </a>
 
-        <main id="main" class="main-content inner-page flex-grow">
-            <section class="content-section max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-                <div class="page-header-wrapper flex justify-between items-center mb-10">
-                    <div class="page-header-text">
-                        <h1 class="section-title text-4xl font-bold font-heading">Наші послуги</h1>
-                        <p class="section-description text-gray-600 mt-2">Оберіть необхідну послугу для вашого улюбленця.</p>
-                    </div>
-                    <img src="Assets/icons/Іконка 1.svg" alt="" aria-hidden="true" class="page-decor-icon w-16 h-16 object-contain hidden sm:block">
-                </div>
-
-                <div class="cards-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <article class="card bg-surface border border-gray-200/80 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
-                        <div>
-                            <h2 class="card-title text-xl font-bold text-gray-900 mb-2 font-heading"><i class="fas fa-stethoscope icon text-primary mr-2" aria-hidden="true"></i> Первинний огляд терапевта</h2>
-                            <p class="card-text text-gray-600 text-sm mb-6">Базовий огляд тварини, збір анамнезу, вимірювання температури та ваги.</p>
-                        </div>
-                        <div class="card-footer flex items-center justify-between pt-4 border-t border-gray-100">
-                            <span class="card-price font-semibold text-primary">від 500 грн • 30 хв</span>
-                            <button type="button" class="btn btn-primary card-btn bg-primary hover:bg-primary-hover text-white px-4 py-2 rounded-xl text-sm font-semibold transition-all" aria-label="Записатися на первинний огляд терапевта">Записатися</button>
-                        </div>
-                    </article>
-
-                    <article class="card bg-surface border border-gray-200/80 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
-                        <div>
-                            <h2 class="card-title text-xl font-bold text-gray-900 mb-2 font-heading"><i class="fas fa-syringe icon text-primary mr-2" aria-hidden="true"></i> Вакцинація комплексна</h2>
-                            <p class="card-text text-gray-600 text-sm mb-6">Захист від основних інфекційних захворювань. Включає огляд лікаря.</p>
-                        </div>
-                        <div class="card-footer flex items-center justify-between pt-4 border-t border-gray-100">
-                            <span class="card-price font-semibold text-primary">від 800 грн • 20 хв</span>
-                            <button type="button" class="btn btn-primary card-btn bg-primary hover:bg-primary-hover text-white px-4 py-2 rounded-xl text-sm font-semibold transition-all" aria-label="Записатися на комплексну вакцинацію">Записатися</button>
-                        </div>
-                    </article>
-
-                    <article class="card bg-surface border border-gray-200/80 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
-                        <div>
-                            <h2 class="card-title text-xl font-bold text-gray-900 mb-2 font-heading"><i class="fas fa-heartbeat icon text-primary mr-2" aria-hidden="true"></i> УЗД черевної порожнини</h2>
-                            <p class="card-text text-gray-600 text-sm mb-6">Детальна діагностика внутрішніх органів за допомогою сучасного обладнання.</p>
-                        </div>
-                        <div class="card-footer flex items-center justify-between pt-4 border-t border-gray-100">
-                            <span class="card-price font-semibold text-primary">від 950 грн • 40 хв</span>
-                            <button type="button" class="btn btn-primary card-btn bg-primary hover:bg-primary-hover text-white px-4 py-2 rounded-xl text-sm font-semibold transition-all" aria-label="Записатися на УЗД черевної порожнини">Записатися</button>
-                        </div>
-                    </article>
-                </div>
-
-                <!-- Семантична секція відеоплеєра -->
-                <figure class="video-container" aria-label="Відеопрезентація ветеринарних послуг клініки КороВет">
-                    <iframe class="video-frame"
-                            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
-                            title="Оглядове відео про послуги клініки КороВет"
-                            loading="lazy"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen>
-                    </iframe>
-                    <figcaption class="sr-only">Оглядове відео про стандарти та підхід клініки КороВет</figcaption>
-                </figure>
-                <!-- Закінчення секції відеоплеєра -->
-            </section>
-        </main>
-
-        <!-- Футер -->
-        <footer class="bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800 w-full mt-auto">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
-                    <div class="space-y-4">
-                        <a href="index.html" class="flex items-center gap-3 focus:outline-none rounded-lg p-1 w-fit">
-                            <img src="Assets/icons/Лого.svg" alt="Логотип КороВет" class="w-10 h-10 object-contain">
-                            <span class="text-2xl font-bold tracking-tight text-white font-heading">КороВет</span>
-                        </a>
-                        <p class="text-sm text-gray-400 leading-relaxed">Професійна турбота про ваших домашніх улюбленців. Сучасна діагностика, кваліфіковані лікарі та екстрена допомога 24/7.</p>
-                    </div>
-                    <div>
-                        <h3 class="text-white font-semibold text-base mb-4 tracking-wide font-heading">Навігація</h3>
-                        <ul class="space-y-2.5 text-sm">
-                            <li><a href="index.html" class="hover:text-white transition-colors duration-200">Головна</a></li>
-                            <li><a href="services.html" class="hover:text-white transition-colors duration-200">Послуги</a></li>
-                            <li><a href="team.html" class="hover:text-white transition-colors duration-200">Наша команда</a></li>
-                            <li><a href="packages.html" class="hover:text-white transition-colors duration-200">Пакети</a></li>
-                            <li><a href="blog.html" class="hover:text-white transition-colors duration-200">Блог та поради</a></li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3 class="text-white font-semibold text-base mb-4 tracking-wide font-heading">Популярні послуги</h3>
-                        <ul class="space-y-2.5 text-sm">
-                            <li><a href="services.html" class="hover:text-white transition-colors duration-200">Первинний огляд терапевта</a></li>
-                            <li><a href="services.html" class="hover:text-white transition-colors duration-200">Комплексна вакцинація</a></li>
-                            <li><a href="services.html" class="hover:text-white transition-colors duration-200">Ультразвукова діагностика (УЗД)</a></li>
-                        </ul>
-                    </div>
-                    <div class="space-y-4">
-                        <h3 class="text-white font-semibold text-base mb-4 tracking-wide font-heading">Контакти</h3>
-                        <address class="contacts space-y-2.5 text-sm text-gray-400 not-italic">
-                            <p class="contact-item flex items-center gap-2"><i class="fas fa-map-marker-alt text-primary" aria-hidden="true"></i> Вул. певна, будинок 7</p>
-                            <p class="contact-item flex items-center gap-2"><i class="fas fa-clock text-primary" aria-hidden="true"></i> Пн-Пт 8.00-22.00</p>
-                            <p class="contact-item flex items-center gap-2"><i class="fas fa-info-circle text-primary" aria-hidden="true"></i> Екстрені випадки: цілодобово</p>
-                            <p class="contact-item flex items-center gap-2"><i class="fas fa-phone-alt text-primary" aria-hidden="true"></i> <a href="tel:+380900000000" class="hover:text-white transition-colors">+380 9##84#2##</a></p>
-                        </address>
-                    </div>
-                </div>
-                <div class="border-t border-gray-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500">
-                    <small class="copyright">&copy; КороВет 2026-2026. Усі права захищені.</small>
-                    <div class="flex gap-6 mt-4 sm:mt-0">
-                        <a href="contacts.html" class="hover:text-gray-400 transition-colors">Політика конфіденційності</a>
-                    </div>
-                </div>
+                <button type="button" aria-expanded="false" aria-label="Відкрити меню" onclick="document.getElementById('mobile-menu').classList.toggle('hidden'); this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') === 'false' ? 'true' : 'false')" class="lg:hidden text-text-main hover:text-primary rounded-md p-1 transition outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <i class="fa-solid fa-bars text-xl" aria-hidden="true"></i>
+                </button>
             </div>
-        </footer>
-    </div>
+        </div>
+
+        <nav id="mobile-menu" class="hidden lg:hidden absolute top-full left-0 w-full bg-surface shadow-md border-t border-border/50 z-10 flex flex-col font-medium text-sm">
+            <a href="index.html" class="px-4 py-3 text-text-main hover:text-primary border-b border-border/50 hover:bg-background transition">Головна</a>
+            <a href="services.html" class="px-4 py-3 text-primary font-bold border-b border-border/50 hover:bg-background transition">Послуги</a>
+            <a href="team.html" class="px-4 py-3 text-text-main hover:text-primary border-b border-border/50 hover:bg-background transition">Команда</a>
+            <a href="packages.html" class="px-4 py-3 text-text-main hover:text-primary border-b border-border/50 hover:bg-background transition">Пакети</a>
+            <a href="blog.html" class="px-4 py-3 text-text-main hover:text-primary border-b border-border/50 hover:bg-background transition">Блог</a>
+            <a href="contacts.html" class="px-4 py-3 text-text-main hover:text-primary hover:bg-background transition">Контакти</a>
+        </nav>
+    </header>
+
+    <main id="main" class="flex-grow py-10 md:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h1 class="text-3xl md:text-4xl font-extrabold text-text-main font-heading mb-3">
+                    Наші послуги
+                </h1>
+                <p class="text-text-muted text-sm md:text-base">
+                    Повний спектр ветеринарної допомоги: від профілактичних оглядів до складної хірургії та цілодобової діагностики.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-14">
+                <article class="bg-surface p-6 rounded-xl border border-border shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-stethoscope text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="text-xl font-bold font-heading text-text-main mb-2">Терапія та огляд</h2>
+                        <p class="text-sm text-text-muted mb-4">Первинна консультація, збір анамнезу, призначення лікування та супровід хронічних захворювань.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-border/60">
+                        <span class="font-bold text-primary">від 450 грн</span>
+                        <a href="appointment.html" class="text-sm font-semibold text-primary hover:text-primary-hover transition">Записатись &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="bg-surface p-6 rounded-xl border border-border shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-syringe text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="text-xl font-bold font-heading text-text-main mb-2">Вакцинація та чипування</h2>
+                        <p class="text-sm text-text-muted mb-4">Щеплення сертифікованими вакцинами, оформлення міжнародного ветеринарного паспорта.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-border/60">
+                        <span class="font-bold text-primary">від 600 грн</span>
+                        <a href="appointment.html" class="text-sm font-semibold text-primary hover:text-primary-hover transition">Записатись &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="bg-surface p-6 rounded-xl border border-border shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-microscope text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="text-xl font-bold font-heading text-text-main mb-2">УЗД та лабораторія</h2>
+                        <p class="text-sm text-text-muted mb-4">Ультразвукова діагностика, загальний та біохімічний аналіз крові з швидкими результатами.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-border/60">
+                        <span class="font-bold text-primary">від 550 грн</span>
+                        <a href="appointment.html" class="text-sm font-semibold text-primary hover:text-primary-hover transition">Записатись &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="bg-surface p-6 rounded-xl border border-border shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-heart-pulse text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="text-xl font-bold font-heading text-text-main mb-2">Хірургія</h2>
+                        <p class="text-sm text-text-muted mb-4">Планові та екстрені оперативні втручання із сучасним газовим наркозом і моніторингом.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-border/60">
+                        <span class="font-bold text-primary">від 1500 грн</span>
+                        <a href="appointment.html" class="text-sm font-semibold text-primary hover:text-primary-hover transition">Записатись &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="bg-surface p-6 rounded-xl border border-border shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-tooth text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="text-xl font-bold font-heading text-text-main mb-2">Стоматологія</h2>
+                        <p class="text-sm text-text-muted mb-4">Ультразвукова чистка зубів, лікування ясен та видалення пошкоджених зубів.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-border/60">
+                        <span class="font-bold text-primary">від 800 грн</span>
+                        <a href="appointment.html" class="text-sm font-semibold text-primary hover:text-primary-hover transition">Записатись &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="bg-surface p-6 rounded-xl border border-border shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-bed-pulse text-xl" aria-hidden="true"></i>
+                        </div>
+                        <h2 class="text-xl font-bold font-heading text-text-main mb-2">Стаціонар 24/7</h2>
+                        <p class="text-sm text-text-muted mb-4">Комфортне перебування після операцій під цілодобовим наглядом лікарів.</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-4 border-t border-border/60">
+                        <span class="font-bold text-primary">від 700 грн/доба</span>
+                        <a href="appointment.html" class="text-sm font-semibold text-primary hover:text-primary-hover transition">Записатись &rarr;</a>
+                    </div>
+                </article>
+            </div>
+
+            <section class="max-w-4xl mx-auto">
+                <h2 class="text-2xl font-bold font-heading text-text-main text-center mb-6">
+                    Як проходить прийом у КороВет
+                </h2>
+                <div class="aspect-video w-full rounded-2xl overflow-hidden shadow-md border border-border bg-black">
+                    <iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" title="Відеоогляд ветеринарної клініки КороВет" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+            <div>
+                <a href="index.html" class="flex items-center gap-2 text-surface text-xl font-bold mb-4 font-heading focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded w-fit">
+                    <img src="Assets/icons/Лого.svg" alt="Логотип КороВет" width="32" height="32" loading="lazy" class="w-8 h-8 object-contain">
+                    <span>КороВет</span>
+                </a>
+                <p class="text-sm text-gray-400">Спеціалізована клініка для тварин. Сучасна діагностика та кваліфіковані лікарі.</p>
+            </div>
+            <div>
+                <h3 class="text-surface font-semibold mb-4 font-heading">Навігація</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-surface transition">Головна</a></li>
+                    <li><a href="services.html" class="hover:text-surface transition">Послуги</a></li>
+                    <li><a href="team.html" class="hover:text-surface transition">Команда</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-surface font-semibold mb-4 font-heading">Клієнтам</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="packages.html" class="hover:text-surface transition">Пакети</a></li>
+                    <li><a href="blog.html" class="hover:text-surface transition">Блог</a></li>
+                    <li><a href="contacts.html" class="hover:text-surface transition">Контакти</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-surface font-semibold mb-4 font-heading">Контакти</h3>
+                <address class="not-italic text-sm space-y-2 text-gray-400">
+                    <p><i class="fa-solid fa-location-dot w-5 text-secondary" aria-hidden="true"></i> м. Львів, вул. Певна, 7</p>
+                    <p><i class="fa-solid fa-phone w-5 text-secondary" aria-hidden="true"></i> <a href="tel:+380991234567" class="hover:text-white transition">+380 99 123 45 67</a></p>
+                    <p><i class="fa-solid fa-envelope w-5 text-secondary" aria-hidden="true"></i> <a href="mailto:info@korovet.ua" class="hover:text-white transition">info@korovet.ua</a></p>
+                </address>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-gray-700 pt-8 text-sm text-gray-400 text-center">
+            &copy; КороВет 2026. Всі права захищені.
+        </div>
+    </footer>
 </body>
 </html>

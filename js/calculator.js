@@ -1,4 +1,4 @@
-﻿document.addEventListener('DOMContentLoaded', () => {
+﻿(() => {
     const form = document.getElementById('calc-form');
     const petTypeSelect = document.getElementById('calc-pet-type');
     const serviceSelect = document.getElementById('calc-service');
@@ -47,18 +47,36 @@
         maximumFractionDigits: 0,
     });
 
+    let currentError = '';
+    let isErrorVisible = false;
+    let currentTotal = EMPTY_RESULT;
+
     function showError(message) {
-        errorMessage.textContent = message;
-        errorArea.classList.remove('hidden');
+        if (currentError !== message) {
+            errorMessage.textContent = message;
+            currentError = message;
+        }
+        if (!isErrorVisible) {
+            errorArea.classList.remove('hidden');
+            isErrorVisible = true;
+        }
     }
 
     function hideError() {
+        if (!isErrorVisible) {
+            return;
+        }
         errorMessage.textContent = '';
         errorArea.classList.add('hidden');
+        currentError = '';
+        isErrorVisible = false;
     }
 
-    function resetTotal() {
-        totalPriceOutput.textContent = EMPTY_RESULT;
+    function setTotal(text) {
+        if (currentTotal !== text) {
+            totalPriceOutput.textContent = text;
+            currentTotal = text;
+        }
     }
 
     function hasKey(obj, key) {
@@ -93,19 +111,19 @@
         const weightState = parseWeight(weightInput.value);
 
         if (weightState.status === 'invalid') {
-            resetTotal();
+            setTotal(EMPTY_RESULT);
             showError('Введіть коректне числове значення ваги тварини.');
             return;
         }
 
         if (weightState.status === 'non_positive') {
-            resetTotal();
+            setTotal(EMPTY_RESULT);
             showError('Вага тварини повинна бути більшою за 0 кг.');
             return;
         }
 
         if (weightState.status === 'out_of_range') {
-            resetTotal();
+            setTotal(EMPTY_RESULT);
             showError(
                 `Допустима вага тварини — від ${WEIGHT_CONFIG.MIN} до ${WEIGHT_CONFIG.MAX} кг.`
             );
@@ -116,7 +134,7 @@
         const isServiceValid = hasKey(SERVICE_PRICES, service);
 
         if (!isPetValid || !isServiceValid || weightState.status === 'empty') {
-            resetTotal();
+            setTotal(EMPTY_RESULT);
             hideError();
             return;
         }
@@ -128,13 +146,13 @@
         );
 
         if (!Number.isFinite(total) || total < 0) {
-            resetTotal();
+            setTotal(EMPTY_RESULT);
             showError('Не вдалося виконати розрахунок. Перевірте введені дані.');
             return;
         }
 
         hideError();
-        totalPriceOutput.textContent = `${priceFormatter.format(total)} грн`;
+        setTotal(`${priceFormatter.format(total)} грн`);
     }
 
     weightInput.addEventListener('keydown', (event) => {
@@ -143,11 +161,9 @@
         }
     });
 
-    petTypeSelect.addEventListener('change', calculatePrice);
-    serviceSelect.addEventListener('change', calculatePrice);
-    weightInput.addEventListener('input', calculatePrice);
+    form.addEventListener('input', calculatePrice);
 
     form.addEventListener('submit', (event) => {
         event.preventDefault();
     });
-});
+})();
